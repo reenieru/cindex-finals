@@ -63,7 +63,7 @@ export default function App() {
   return (
     <ErrorBoundary>
       <MotionConfig reducedMotion="user">
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <div className="min-h-screen bg-white text-[#0A0A0C] flex flex-col">
             <CustomPointer />
             <Navbar user={user} onOpenLogin={() => setLoginOpen(true)} />
